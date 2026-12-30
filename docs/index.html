@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To Do List</title>
+  <link rel="stylesheet" href="styles/main.css">
+  <!-- Paste anything else from partials/header.ejs here (fonts, nav, etc.) -->
+</head>
+
+<body>
+  <div class="box" id="heading">
+    <h1 id="list-title">Today</h1>
+  </div>
+
+  <div class="box" id="list-box">
+    <!-- Items are inserted here by script.js, above the add form -->
+
+    <form class="item" id="add-form">
+      <input type="text" name="newItem" id="new-item" placeholder="New Item" autocomplete="off" autofocus />
+      <button class="add" type="submit">+</button>
+    </form>
+  </div>
+
+  <!-- Paste anything from partials/footer.ejs here -->
+
+  <script src="script.js"></script>
+</body>
+
+</html>
